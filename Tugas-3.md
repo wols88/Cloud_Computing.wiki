@@ -20,4 +20,15 @@ NIM : 52019038
 ![17) wilson-nod…s-service – Service details – Kubernetes Engine – My Project 52019038 – Google Cloud Platform - Google Chrome 4_19_2022 12_05_42 PM](https://user-images.githubusercontent.com/77319581/163919203-3cec9f65-4876-4e37-ac96-d5332f081cb4.png)
 ![18) Expose a deployment – Kubernetes Engine – My Project 52019038 – Google Cloud Platform - Google Chrome 4_16_2022 5_33_30 PM](https://user-images.githubusercontent.com/77319581/163919214-57c43c38-fe9a-4274-a3e8-a247be2906be.png)
 
+Hadiah Praktek
+![1) Meet - haw-hdrw-vqh - Google Chrome 4_19_2022 11_04_06 AM](https://user-images.githubusercontent.com/77319581/163920401-e631ffe9-6f48-4814-8601-702d4fc536de.png)
+![2) Meet - haw-hdrw-vqh - Google Chrome 4_19_2022 11_16_17 AM](https://user-images.githubusercontent.com/77319581/163920411-b4296d72-dacd-423e-8e5a-5d7e7dd7739c.png)
+![3) Meet - haw-hdrw-vqh - Google Chrome 4_19_2022 11_17_04 AM](https://user-images.githubusercontent.com/77319581/163920436-1cb3cf1c-2545-4f4f-9784-6321fd2f6d1a.png)
+![4) Meet - haw-hdrw-vqh - Google Chrome 4_19_2022 11_17_10 AM](https://user-images.githubusercontent.com/77319581/163920439-f566472c-aa93-453c-84cc-03c3d2d3284a.png)
+![5) 34 93 251 131 - Google Chrome 4_19_2022 11_17_30 AM](https://user-images.githubusercontent.com/77319581/163920464-d0ded5a9-5a59-43e6-b8ee-4ae34dc475d6.png)
+![6) 34 93 251 131 - Google Chrome 4_19_2022 11_27_22 AM](https://user-images.githubusercontent.com/77319581/163920467-1c64cf5c-a4b1-4090-bc11-02788d1925e6.png)
+![7) 34 93 251 131 - Google Chrome 4_19_2022 11_29_09 AM](https://user-images.githubusercontent.com/77319581/163920474-ca1268e2-9e06-47ee-8e8c-fc516d7857be.png)
+![8) 34 93 251 131 - Google Chrome 4_19_2022 11_30_09 AM](https://user-images.githubusercontent.com/77319581/163920497-ba5036e8-ac5f-4282-9704-53844837df73.png)
+![9) 34 93 251 131 - Google Chrome 4_19_2022 11_30_14 AM](https://user-images.githubusercontent.com/77319581/163920501-9c837742-4018-4e43-86fc-e3a5fe09cfda.png)
+![10) 34 93 251 131 - Google Chrome 4_19_2022 11_30_24 AM](https://user-images.githubusercontent.com/77319581/163920511-90480527-2796-447f-8a47-fc839a5fd5cf.png)
 
