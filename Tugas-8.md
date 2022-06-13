@@ -1,0 +1,27 @@
+Latihan :
+![1) Create dataset – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_27_08 AM](https://user-images.githubusercontent.com/77319581/173278112-b8bea955-fe9a-457e-b091-764716742692.png)
+![2) Wilson – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_27_28 AM](https://user-images.githubusercontent.com/77319581/173278117-75c2c5c3-5e1a-4a13-aa8e-8c6326374b12.png)
+![3) Create table – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_23_36 AM](https://user-images.githubusercontent.com/77319581/173278121-b5a223dc-2800-400c-a7c2-7568cbc4b24c.png)
+![4) Create table – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_24_04 AM](https://user-images.githubusercontent.com/77319581/173278127-ba903eb9-c5f7-4a21-a772-bb2329857604.png)
+![5) Create table – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_24_09 AM](https://user-images.githubusercontent.com/77319581/173278130-449f7d9b-a71d-40f8-81f1-a4322528e2c8.png)
+![6) SQL workspace – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_39_13 AM](https://user-images.githubusercontent.com/77319581/173278133-59c6f03e-bb07-455e-90f5-55e2609deb07.png)
+![7) SQL workspace – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_41_03 AM](https://user-images.githubusercontent.com/77319581/173278134-27fd4204-6f2c-4f77-b301-cb4230be32e3.png)
+![8) SQL workspace – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 10_55_20 AM](https://user-images.githubusercontent.com/77319581/173278136-543bc1c2-5de8-4a40-ae70-75f65b97aa11.png)
+![9) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_24_45 AM](https://user-images.githubusercontent.com/77319581/173278140-c9c53fd4-6c14-4789-be38-e209bbba25a5.png)
+![10) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_24_51 AM](https://user-images.githubusercontent.com/77319581/173278150-45015c86-0ed3-4689-a10a-7e9fe99a3e3f.png)
+![11) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_24_59 AM](https://user-images.githubusercontent.com/77319581/173278166-096f1934-e245-4afb-949d-ac0189da37c2.png)
+![12) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_25_04 AM](https://user-images.githubusercontent.com/77319581/173278178-882d211c-cac1-4c7b-a493-ded05b16fe74.png)
+![13) Google Data Studio - Google Chrome 6_13_2022 11_06_25 AM](https://user-images.githubusercontent.com/77319581/173278186-043fafac-c920-4eae-8893-bcd57c7c243a.png)
+![14) Google Data Studio - Google Chrome 6_13_2022 11_09_06 AM](https://user-images.githubusercontent.com/77319581/173278191-d04fdd18-1d27-4616-9b1c-74fd4b19fed8.png)
+![15) Google Data Studio - Google Chrome 6_13_2022 11_09_24 AM](https://user-images.githubusercontent.com/77319581/173278196-ced44ac1-1cb0-4390-838c-bb9192967154.png)
+![16) Laporan Tanpa Judul - Google Chrome 6_13_2022 11_10_29 AM](https://user-images.githubusercontent.com/77319581/173278199-d9c4ae76-4982-467e-8833-7073c7f68cf6.png)
+![17) Laporan Tanpa Judul - Google Chrome 6_13_2022 11_13_38 AM](https://user-images.githubusercontent.com/77319581/173278206-116414a5-ea99-489e-931f-2c140857d95c.png)
+![18) Laporan Tanpa Judul - Google Chrome 6_13_2022 11_14_26 AM](https://user-images.githubusercontent.com/77319581/173278211-6c15c4fd-a06f-43b5-9bb6-bec3ebf629ce.png)
+![19) WilsonTable - Google Chrome 6_13_2022 11_16_46 AM](https://user-images.githubusercontent.com/77319581/173278220-fb89a1c8-7b56-4d88-99fa-0c948a88de37.png)
+
+Tugas Hadiah:
+![1) SQL workspace – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_39_01 AM](https://user-images.githubusercontent.com/77319581/173278246-278e11dd-d609-42f5-8301-c6f6ab82cce6.png)
+![2) SQL workspace – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_37_33 AM](https://user-images.githubusercontent.com/77319581/173278260-f7b9fdbd-c330-4975-b864-a24ed1f36f64.png)
+![3) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_41_13 AM](https://user-images.githubusercontent.com/77319581/173278270-eceab81a-0ca9-4a1d-89d0-a1fa2401b7a8.png)
+![4) Query results – BigQuery – My Project 52019038 – Google Cloud Platform - Google Chrome 6_13_2022 11_53_14 AM](https://user-images.githubusercontent.com/77319581/173278293-b84152f8-e709-463c-b24e-3924979749c6.png)
+
